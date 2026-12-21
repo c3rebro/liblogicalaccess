@@ -52,3 +52,5 @@ add_gtest_test(test_nfctag2cardservice.cpp)
 target_link_libraries(test_nfctag2cardservice PUBLIC mifareultralightcards)
 # A regression of the endless loop must end the test, not the build job.
 set_tests_properties(test_nfctag2cardservice PROPERTIES TIMEOUT 120)
+add_gtest_test(test_nfctag2capabilitycontainer.cpp)
+target_link_libraries(test_nfctag2capabilitycontainer PUBLIC mifareultralightcards)
